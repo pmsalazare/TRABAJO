@@ -2471,3 +2471,1517 @@ Watching for file changes with StatReloader
 "GET /static/css/auth.css HTTP/1.1" 304 0
 C:\Users\ricar\OneDrive\Imágenes\proyecto_progra\proyecto\tienda\models.py changed, reloading.
 Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\Paulo\Downloads\TRABAJO\proyecto\miweb\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 18041
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 200 29190
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 200 23354
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 200 57664
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 200 199947
+"GET /static/css/style.css HTTP/1.1" 200 8262
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 200 272667
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 200 29322
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 200 74982
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 200 242403
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 200 338570
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 200 97902
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 200 265034
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 200 16570
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 200 67184
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 200 36471
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 200 21715
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 200 25721
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 200 24748
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 200 89969
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 200 53163
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 200 121368
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 200 206525
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 200 17961
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 200 133605
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 200 313012
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 200 161490
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 200 16092
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 200 115438
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 200 30483
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 200 293390
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 200 387791
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 200 389172
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 200 274066
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 200 8718
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 200 126320
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 200 136415
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 8231
+"GET /login/ HTTP/1.1" 200 1273
+"GET /static/css/auth.css HTTP/1.1" 200 3374
+"GET / HTTP/1.1" 200 18041
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/css/style.css HTTP/1.1" 200 8394
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1273
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /auto-deportivo/ HTTP/1.1" 200 9481
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/css/responsive.css HTTP/1.1" 200 3362
+"GET /static/img/auto-interior.jpg HTTP/1.1" 404 1990
+"GET /static/js/main.js HTTP/1.1" 404 1957
+"GET /static/img/auto-detalle.jpg HTTP/1.1" 404 1987
+"GET /static/img/auto-motor.jpg HTTP/1.1" 404 1981
+"GET /auto-deportivo/ HTTP/1.1" 200 9481
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/auto-interior.jpg HTTP/1.1" 404 1990
+"GET /static/img/auto-motor.jpg HTTP/1.1" 404 1981
+"GET /static/img/auto-detalle.jpg HTTP/1.1" 404 1987
+"GET /static/js/main.js HTTP/1.1" 404 1957
+"GET / HTTP/1.1" 200 19105
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/css/style.css HTTP/1.1" 200 8394
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 200 8394
+"GET / HTTP/1.1" 200 18041
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1273
+"GET /static/css/auth.css HTTP/1.1" 200 3297
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1273
+"GET /static/css/auth.css HTTP/1.1" 200 3514
+"GET / HTTP/1.1" 200 18041
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 2400
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1273
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1559
+"GET /login/ HTTP/1.1" 200 1559
+"GET / HTTP/1.1" 200 18041
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 200 4774
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 200 5059
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 200 5000
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 200 5214
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 200 4471
+"GET / HTTP/1.1" 200 18041
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 200 4841
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 200 5059
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 200 5184
+"GET / HTTP/1.1" 200 18041
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 200 5184
+"GET / HTTP/1.1" 200 18041
+"GET /login/ HTTP/1.1" 200 1559
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18041
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /login/ HTTP/1.1" 200 1559
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 5322
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18052
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5322
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 5322
+"GET /registro/ HTTP/1.1" 200 5322
+"GET /login/ HTTP/1.1" 200 7575
+"GET /registro/ HTTP/1.1" 200 5322
+"GET /login/ HTTP/1.1" 200 7575
+"GET / HTTP/1.1" 200 18052
+"GET /login/ HTTP/1.1" 200 1569
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 7575
+"GET /login/ HTTP/1.1" 200 1569
+"GET / HTTP/1.1" 200 18052
+"GET /login/ HTTP/1.1" 200 1569
+"GET /registro/ HTTP/1.1" 200 7575
+"GET / HTTP/1.1" 200 18052
+"GET /login/ HTTP/1.1" 200 1569
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 7575
+"GET / HTTP/1.1" 200 18052
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 7671
+"GET /static/css/auth.css HTTP/1.1" 304 0
+Internal Server Error: /registro/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\tienda\views\auth.py", line 33, in register_view
+    return render(request, 'tienda/registration/registro.html', {'form': form})
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'register' not found. 'register' is not a valid view function or pattern name.
+"GET /registro/ HTTP/1.1" 500 121383
+Internal Server Error: /registro/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\tienda\views\auth.py", line 33, in register_view
+    return render(request, 'tienda/registration/registro.html', {'form': form})
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'register' not found. 'register' is not a valid view function or pattern name.
+"GET /registro/ HTTP/1.1" 500 121246
+Internal Server Error: /registro/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\tienda\views\auth.py", line 33, in register_view
+    return render(request, 'tienda/registration/registro.html', {'form': form})
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'register' not found. 'register' is not a valid view function or pattern name.
+"GET /registro/ HTTP/1.1" 500 121957
+Internal Server Error: /registro/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\tienda\views\auth.py", line 33, in register_view
+    return render(request, 'tienda/registration/registro.html', {'form': form})
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'register' not found. 'register' is not a valid view function or pattern name.
+"GET /registro/ HTTP/1.1" 500 121820
+"GET /login/ HTTP/1.1" 200 1569
+"GET /static/css/auth.css HTTP/1.1" 200 6398
+Internal Server Error: /registro/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\tienda\views\auth.py", line 33, in register_view
+    return render(request, 'tienda/registration/registro.html', {'form': form})
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'register' not found. 'register' is not a valid view function or pattern name.
+"GET /registro/ HTTP/1.1" 500 121820
+"GET / HTTP/1.1" 200 18052
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+Internal Server Error: /registro/
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\tienda\views\auth.py", line 33, in register_view
+    return render(request, 'tienda/registration/registro.html', {'form': form})
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'register' not found. 'register' is not a valid view function or pattern name.
+"GET /registro/ HTTP/1.1" 500 121820
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 4859
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 4875
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 4875
+"GET /static/css/auth.css HTTP/1.1" 200 6398
+"GET /login/ HTTP/1.1" 200 1569
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 4875
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18052
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 6483
+"GET /static/css/auth.css HTTP/1.1" 200 6398
+"GET /registro/ HTTP/1.1" 200 6093
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 6093
+"GET /static/css/auth.css HTTP/1.1" 200 7728
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 18052
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 6093
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 6093
+"GET /static/css/auth.css HTTP/1.1" 200 7777
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 7663
+Forbidden (CSRF token missing.): /registro/
+"POST /registro/ HTTP/1.1" 403 2502
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 6093
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 18052
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 3419
+Not Found: /registro/auth.css
+"GET /registro/auth.css HTTP/1.1" 404 8249
+"GET / HTTP/1.1" 200 18052
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 15175
+"GET /static/css/auth.css HTTP/1.1" 200 6398
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 5289
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /static/css/auth.css HTTP/1.1" 304 0
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 18052
+"GET /static/css/style.css HTTP/1.1" 304 0
+"GET /static/img/subastas/auto-deportivo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/moto_honda.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/toyota_4.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici_ele.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/scooter_el.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/aveo_usado.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chevrolet_pick.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop_hp.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet_14.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/s_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/monitor_27.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/auriculares_blu.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/smart_xiaomi.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/disco_duro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ps5_con.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/xbox_Series.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/fc_25.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/silla_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/control_ps5.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/teclado_meca.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/head_gamer.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_centro.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_playa.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/departamento_amobla.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_mina.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/casa_rural.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/apple_imagen.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/loft_urbano.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike_air1.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bolso_vui.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume_dior.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lentes_ray.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/reloj_fosil.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/chaqueta_adidas.jpg HTTP/1.1" 304 0
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 8231
+"GET /login/ HTTP/1.1" 200 1569
+"GET /static/css/auth.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5289
+"GET / HTTP/1.1" 200 18052
+"GET / HTTP/1.1" 200 18052
+"GET /registro/ HTTP/1.1" 200 5289
+"GET / HTTP/1.1" 200 18052
+"GET / HTTP/1.1" 200 16999
+"GET / HTTP/1.1" 200 15957
+"GET / HTTP/1.1" 200 18052
+"GET / HTTP/1.1" 200 9297
+"GET / HTTP/1.1" 200 9263
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /login/ HTTP/1.1" 200 1569
+"GET /registro/ HTTP/1.1" 200 5289
+"GET / HTTP/1.1" 200 9263
+"GET /login/ HTTP/1.1" 200 1569
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /registro/ HTTP/1.1" 200 5289
+"GET / HTTP/1.1" 200 9263
+"GET /registro/ HTTP/1.1" 200 5289
+"POST /registro/ HTTP/1.1" 200 5289
+"GET / HTTP/1.1" 200 9263
+C:\Users\Paulo\Downloads\TRABAJO\proyecto\tienda\models.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\Paulo\Downloads\TRABAJO\proyecto\tienda\models.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 9272
+"GET /contacto/ HTTP/1.1" 200 3367
+"GET /static/js/main.js HTTP/1.1" 404 1957
+"GET /static/css/responsive.css HTTP/1.1" 200 3362
+"GET / HTTP/1.1" 200 9272
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /login/ HTTP/1.1" 200 1569
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /login/ HTTP/1.1" 200 1569
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /login/ HTTP/1.1" 200 1569
+"GET / HTTP/1.1" 200 9272
+"GET / HTTP/1.1" 200 9272
+"GET /contacto/ HTTP/1.1" 200 1811
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /login/ HTTP/1.1" 200 1569
+"GET /registro/ HTTP/1.1" 200 5289
+"GET / HTTP/1.1" 200 9272
+"GET /contacto/ HTTP/1.1" 200 1937
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /login/ HTTP/1.1" 200 1569
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /login/ HTTP/1.1" 200 1569
+"GET /registro/ HTTP/1.1" 200 5289
+"GET /login/ HTTP/1.1" 200 1569
+"GET /registro/ HTTP/1.1" 200 5289
+"GET / HTTP/1.1" 200 9272
+"GET /contacto/ HTTP/1.1" 200 1946
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /contacto/ HTTP/1.1" 200 1946
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /contacto/ HTTP/1.1" 200 1946
+"GET /contacto/ HTTP/1.1" 200 1946
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET / HTTP/1.1" 200 9272
+"GET / HTTP/1.1" 200 9272
+"GET /contacto/ HTTP/1.1" 200 1946
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET /registro/ HTTP/1.1" 200 5298
+"GET / HTTP/1.1" 200 9272
+"GET /contacto/ HTTP/1.1" 200 1946
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET / HTTP/1.1" 200 9272
+Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\tienda\views\views.py", line 21, in inicio
+    return render(request, 'tienda/inicio.html', {
+        'productos_destacados': productos_destacados,
+        'subastas_activas': subastas_activas
+    })
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Paulo\Downloads\TRABAJO\proyecto\.venv\Lib\site-packages\django\urls\resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'categoria_autos_deportivos' not found. 'categoria_autos_deportivos' is not a valid view function or pattern name.
+"GET / HTTP/1.1" 500 126890
+"GET / HTTP/1.1" 200 9272
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /contacto/ HTTP/1.1" 200 1946
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET /registro/ HTTP/1.1" 200 5298
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 8019
+"GET / HTTP/1.1" 200 7993
+"GET /static/css/estilo.css HTTP/1.1" 200 6006
+"GET / HTTP/1.1" 200 7990
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET / HTTP/1.1" 200 7990
+"GET /static/css/estilo.css HTTP/1.1" 200 5640
+"GET /contacto/ HTTP/1.1" 200 1946
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET /registro/ HTTP/1.1" 200 5298
+"GET / HTTP/1.1" 200 7990
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 7990
+"GET /static/css/estilo.css HTTP/1.1" 200 5671
+"GET / HTTP/1.1" 200 7990
+"GET /static/css/estilo.css HTTP/1.1" 200 5639
+"GET / HTTP/1.1" 200 7990
+"GET /static/css/estilo.css HTTP/1.1" 200 5656
+"GET / HTTP/1.1" 200 7990
+"GET /static/css/estilo.css HTTP/1.1" 200 5639
+"GET / HTTP/1.1" 200 7990
+"GET /static/css/estilo.css HTTP/1.1" 200 5798
+"GET / HTTP/1.1" 200 7990
+"GET /static/css/estilo.css HTTP/1.1" 200 5798
+"GET / HTTP/1.1" 200 7991
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 7997
+"GET / HTTP/1.1" 200 7993
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9901
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9901
+"GET /static/css/estilo.css HTTP/1.1" 200 5798
+"GET / HTTP/1.1" 200 9901
+"GET /static/css/estilo.css HTTP/1.1" 200 5428
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /contacto/ HTTP/1.1" 200 1946
+"GET / HTTP/1.1" 200 9901
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5298
+"GET / HTTP/1.1" 200 9901
+"GET /static/css/estilo.css HTTP/1.1" 200 5489
+"GET / HTTP/1.1" 200 9901
+"GET /static/css/estilo.css HTTP/1.1" 200 6922
+"GET / HTTP/1.1" 200 9901
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9901
+"GET /static/css/estilo.css HTTP/1.1" 200 7052
+"GET / HTTP/1.1" 200 9901
+"GET /static/css/estilo.css HTTP/1.1" 200 7905
+"GET / HTTP/1.1" 200 9901
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9918
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9945
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5298
+"GET / HTTP/1.1" 200 9945
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET /contacto/ HTTP/1.1" 200 3420
+"GET / HTTP/1.1" 200 9996
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 200 6957
+"GET /login/ HTTP/1.1" 200 1578
+"GET / HTTP/1.1" 200 9996
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9996
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9996
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9951
+"GET /static/css/estilo.css HTTP/1.1" 200 7905
+"GET / HTTP/1.1" 200 9951
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9951
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9946
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9946
+"GET / HTTP/1.1" 200 9945
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9945
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9991
+"GET /static/js/main.js HTTP/1.1" 200 6957
+"GET / HTTP/1.1" 200 9991
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9991
+"GET /static/js/main.js HTTP/1.1" 200 0
+"GET / HTTP/1.1" 200 9991
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 200 2959
+"GET / HTTP/1.1" 200 9991
+"GET /static/js/main.js HTTP/1.1" 200 2961
+"GET / HTTP/1.1" 200 9991
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9991
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9991
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9991
+"GET /static/js/main.js HTTP/1.1" 200 2961
+"GET / HTTP/1.1" 200 9991
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9991
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 10351
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9996
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET / HTTP/1.1" 200 9996
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9996
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9996
+"GET / HTTP/1.1" 200 9992
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 200 6213
+"GET / HTTP/1.1" 200 9992
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/motcicleta.jpg HTTP/1.1" 404 2008
+"GET / HTTP/1.1" 200 9993
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 200 13444
+"GET / HTTP/1.1" 200 9989
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 200 35473
+"GET / HTTP/1.1" 200 9985
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 200 10178
+"GET / HTTP/1.1" 200 9983
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 200 121664
+"GET / HTTP/1.1" 200 9985
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 200 101432
+"GET / HTTP/1.1" 200 9982
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 200 120012
+"GET / HTTP/1.1" 200 9982
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 200 54222
+"GET / HTTP/1.1" 200 9983
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 200 33913
+"GET / HTTP/1.1" 200 9977
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidiajpg HTTP/1.1" 404 1993
+"GET / HTTP/1.1" 200 9978
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 200 81671
+"GET / HTTP/1.1" 200 9977
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 200 14282
+"GET / HTTP/1.1" 200 9975
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/accesorio.jpg HTTP/1.1" 404 2005
+"GET / HTTP/1.1" 200 9975
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 200 22645
+"GET / HTTP/1.1" 200 9971
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 304 0
+"GET /static/img/subastas/campo.jpeg HTTP/1.1" 404 1996
+"GET / HTTP/1.1" 200 9970
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 200 158907
+"GET / HTTP/1.1" 200 9966
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 304 0
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 200 583008
+"GET / HTTP/1.1" 200 9962
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 304 0
+"GET /static/img/subastas/playa.jpeg HTTP/1.1" 200 169927
+"GET / HTTP/1.1" 200 9960
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 304 0
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/playa.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/mansion.jpg HTTP/1.1" 200 34256
+"GET / HTTP/1.1" 200 9957
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 304 0
+"GET /static/img/subastas/playa.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/mansion.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/gucci.jpeg HTTP/1.1" 404 1996
+"GET / HTTP/1.1" 200 9956
+"GET /static/img/subastas/gucci.jpg HTTP/1.1" 200 24012
+"GET / HTTP/1.1" 200 9956
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 304 0
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/mansion.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/playa.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/gucci.png HTTP/1.1" 200 54082
+"GET / HTTP/1.1" 200 9951
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 304 0
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/playa.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/gucci.png HTTP/1.1" 304 0
+"GET /static/img/subastas/mansion.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume.png HTTP/1.1" 404 1999
+"GET / HTTP/1.1" 200 9951
+"GET /static/img/subastas/gucci.png HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume.jpg HTTP/1.1" 200 5922
+"GET / HTTP/1.1" 200 9947
+"GET /static/js/main.js HTTP/1.1" 304 0
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 304 0
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/playa.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike.jpeg HTTP/1.1" 404 1993
+"GET /static/img/subastas/mansion.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/gucci.png HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume.jpg HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 9946
+"GET /static/img/subastas/nike.jpg HTTP/1.1" 200 6369
+"GET / HTTP/1.1" 200 9939
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/playa.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/mansion.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/gucci.png HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/watch.jpg HTTP/1.1" 200 115438
+"GET /contacto/ HTTP/1.1" 200 1947
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET /registro/ HTTP/1.1" 200 5298
+"GET / HTTP/1.1" 200 9939
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 304 0
+"GET /static/css/estilo.css HTTP/1.1" 304 0
+"GET /static/img/subastas/tablet.png HTTP/1.1" 304 0
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 304 0
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/playa.jpeg HTTP/1.1" 304 0
+"GET /static/img/subastas/mansion.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/nike.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/watch.jpg HTTP/1.1" 304 0
+"GET /static/img/subastas/gucci.png HTTP/1.1" 304 0
+"GET /static/img/subastas/perfume.jpg HTTP/1.1" 304 0
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET /contacto/ HTTP/1.1" 200 1947
+"GET /login/ HTTP/1.1" 200 1578
+"GET /contacto/ HTTP/1.1" 200 1947
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 9939
+"GET /static/css/estilo.css HTTP/1.1" 200 7903
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 200 6213
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 200 13444
+"GET /static/js/main.js HTTP/1.1" 200 2961
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 200 10178
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 200 35473
+"GET /static/img/subastas/tablet.png HTTP/1.1" 200 120012
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 200 33913
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 200 54222
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 200 121664
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 200 81671
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 200 101432
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 200 14282
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 200 22645
+"GET /static/img/subastas/mansion.jpg HTTP/1.1" 200 34256
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 200 158907
+"GET /static/img/subastas/playa.jpeg HTTP/1.1" 200 169927
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 200 583008
+"GET /static/img/subastas/nike.jpg HTTP/1.1" 200 6369
+"GET /static/img/subastas/watch.jpg HTTP/1.1" 200 115438
+"GET /static/img/subastas/gucci.png HTTP/1.1" 200 54082
+"GET /static/img/subastas/perfume.jpg HTTP/1.1" 200 5922
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 8231
+"GET /contacto/ HTTP/1.1" 200 1947
+"GET /static/css/auth.css HTTP/1.1" 200 6398
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /login/ HTTP/1.1" 200 1578
+"GET /login/ HTTP/1.1" 200 1578
+"GET / HTTP/1.1" 200 9939
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 9939
+"GET /static/img/subastas/lamborcito.jpg HTTP/1.1" 200 6213
+"GET /static/img/subastas/motocicleta.jpg HTTP/1.1" 200 13444
+"GET /static/css/estilo.css HTTP/1.1" 200 7903
+"GET /static/js/main.js HTTP/1.1" 200 2961
+"GET /static/img/subastas/tablet.png HTTP/1.1" 200 120012
+"GET /static/img/subastas/bici.jpg HTTP/1.1" 200 10178
+"GET /static/img/subastas/ford.jpg HTTP/1.1" 200 35473
+"GET /static/img/subastas/laptop.jpeg HTTP/1.1" 200 121664
+"GET /static/img/subastas/iphone.jpg HTTP/1.1" 200 101432
+"GET /static/img/subastas/periferico.jpg HTTP/1.1" 200 54222
+"GET /static/img/subastas/accesorio.png HTTP/1.1" 200 22645
+"GET /static/img/subastas/nintendo.jpg HTTP/1.1" 200 33913
+"GET /static/img/subastas/csgo.jpg HTTP/1.1" 200 14282
+"GET /static/img/subastas/nvidia.jpg HTTP/1.1" 200 81671
+"GET /static/img/subastas/campo.jpg HTTP/1.1" 200 158907
+"GET /static/img/subastas/mansion.jpg HTTP/1.1" 200 34256
+"GET /static/img/subastas/gucci.png HTTP/1.1" 200 54082
+"GET /static/img/subastas/playa.jpeg HTTP/1.1" 200 169927
+"GET /static/img/subastas/nike.jpg HTTP/1.1" 200 6369
+"GET /static/img/subastas/watch.jpg HTTP/1.1" 200 115438
+"GET /static/img/subastas/urbano.jpeg HTTP/1.1" 200 583008
+"GET /static/img/subastas/perfume.jpg HTTP/1.1" 200 5922
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 8231
+"GET /registro/ HTTP/1.1" 200 5298
+"GET /static/css/auth.css HTTP/1.1" 200 6398
+"GET /login/ HTTP/1.1" 200 1578
+"GET / HTTP/1.1" 200 9939

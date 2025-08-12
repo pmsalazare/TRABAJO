@@ -1,28 +1,50 @@
-{% extends 'tienda/base.html' %}
+<!DOCTYPE html>
+{% load static %}
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - BLACK PANTHER</title>
+    <link rel="stylesheet" href="{% static 'css/auth.css' %}">
+</head>
+<body>
+    <header class="header">
+        <h1>BLACK PANTHER</h1>
+        <nav class="nav">
+            <ul>
+                <li><a href="{% url 'tienda:inicio' %}">Inicio</a></li>
+                <li><a href="#">Subastas</a></li>
+                <li><a href="#">Mis Subastas</a></li>
+                <li><a href="{% url 'tienda:contacto' %}">Contacto</a></li>
+                <li><a href="{% url 'tienda:registro' %}">Crear Usuario</a></li>
+                <li><a href="{% url 'tienda:login' %}">Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
 
-{% block title %}Contacto - SubastasPro{% endblock %}
+    <section class="login-container">
+        <h1>Contacto</h1>
+        <p class="form-description" style="text-align: center; margin-bottom: 1.5rem;">
+            ¿Tienes preguntas? Contáctanos a través del siguiente formulario:
+        </p>
 
-{% block content %}
-<section class="contact-section">
-    <div class="container">
-        <h2>Contacto</h2>
-        <div class="contact-content">
-            <p>¿Tienes preguntas? Contáctanos a través del siguiente formulario:</p>
-            
-            <form method="post" class="contact-form">
-                {% csrf_token %}
-                <div class="form-group">
-                    <input type="text" name="nombre" placeholder="Tu nombre" required>
-                </div>
-                <div class="form-group">
-                    <input type="email" name="email" placeholder="Tu email" required>
-                </div>
-                <div class="form-group">
-                    <textarea name="mensaje" placeholder="Tu mensaje" required></textarea>
-                </div>
-                <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
-            </form>
-        </div>
-    </div>
-</section>
-{% endblock %}
+        <form method="post" class="form">
+            {% csrf_token %}
+            <div class="input-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="input-group">
+                <label for="email">Correo Electrónico</label>
+                <input type="email" id="email" name="email" placeholder="Tu email" required>
+            </div>
+            <div class="input-group">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" class="textarea" rows="5" placeholder="Tu mensaje" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Enviar Mensaje</button>
+        </form>
+    </section>
+</body>
+</html>
+
